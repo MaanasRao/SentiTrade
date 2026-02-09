@@ -124,13 +124,13 @@ function getOverallRecommendation(score: number) {
 /**
  * Empty state prompting user to start analysis
  */
-function EmptyState({ 
-  ticker, 
-  runAnalysis, 
-  isAnalyzing 
-}: { 
-  ticker: string; 
-  runAnalysis: () => void; 
+function EmptyState({
+  ticker,
+  runAnalysis,
+  isAnalyzing
+}: {
+  ticker: string;
+  runAnalysis: () => void;
   isAnalyzing: boolean;
 }) {
   return (
@@ -284,11 +284,11 @@ function BarometerCard({ overallScore }: { overallScore: number }) {
 /**
  * Individual source result card
  */
-function SourceCard({ 
-  sourceKey, 
-  result, 
-  index 
-}: { 
+function SourceCard({
+  sourceKey,
+  result,
+  index
+}: {
   sourceKey: keyof SourceWeights;
   result: { recommendation: "buy" | "sell" | "hold"; score: number };
   index: number;
@@ -348,9 +348,9 @@ function SourceCard({
 /**
  * Source breakdown section
  */
-function SourceBreakdown({ 
-  sources 
-}: { 
+function SourceBreakdown({
+  sources
+}: {
   sources: AnalysisResult["sources"];
 }) {
   return (
@@ -402,10 +402,10 @@ export function AIAnalysisTab({
       className="space-y-6"
     >
       {!analysis.result ? (
-        <EmptyState 
-          ticker={ticker} 
-          runAnalysis={runAnalysis} 
-          isAnalyzing={analysis.isAnalyzing} 
+        <EmptyState
+          ticker={ticker}
+          runAnalysis={runAnalysis}
+          isAnalyzing={analysis.isAnalyzing}
         />
       ) : (
         <>

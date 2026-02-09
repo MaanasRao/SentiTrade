@@ -8,13 +8,8 @@ export const INDUSTRY_STOCKS: Record<string, string[]> = {
   technology: [
     "AAPL",   // Apple
     "GOOGL",  // Google
-    "MSFT",   // Microsoft
     "NVDA",   // NVIDIA
     "IBM",    // IBM
-    "DUOL",   // Duolingo
-    "META",   // Meta
-    "BB",     // BlackBerry (Canadian)
-    "OTEX",   // Open Text (Canadian)
   ],
 
   // Financial Services - Canadian banks prioritized
@@ -22,92 +17,51 @@ export const INDUSTRY_STOCKS: Record<string, string[]> = {
     "BMO",    // Bank of Montreal (Canadian)
     "TD",     // Toronto-Dominion (Canadian)
     "BNS",    // Bank of Nova Scotia (Canadian)
-    "CM",     // CIBC (Canadian)
-    "MFC",    // Manulife (Canadian)
-    "GS",     // Goldman Sachs
-    "V",      // Visa
-    "MA",     // Mastercard
-    "JPM",    // JPMorgan
   ],
 
   // Energy sector - Canadian oil & gas prioritized
   energy: [
     "CNQ",    // Canadian Natural Resources (Canadian)
-    "SU",     // Suncor (Canadian)
-    "ENB",    // Enbridge (Canadian)
-    "TRP",    // TC Energy (Canadian)
-    "IMO",    // Imperial Oil (Canadian)
-    "CVX",    // Chevron
-    "COP",    // ConocoPhillips
-    "BP",     // BP
   ],
 
   // Healthcare sector
   healthcare: [
     "JNJ",    // Johnson & Johnson
     "PFE",    // Pfizer
-    "UNH",    // UnitedHealth
-    "ABT",    // Abbott
-    "MRK",    // Merck
-    "LLY",    // Eli Lilly
   ],
 
   // Consumer Goods sector
   consumer: [
     "L",      // Loblaw (Canadian)
     "DOL",    // Dollarama (Canadian)
-    "COST",   // Costco
-    "WMT",    // Walmart
-    "PG",     // Procter & Gamble
-    "KO",     // Coca-Cola
   ],
 
   // Industrial sector
   industrial: [
     "CNI",    // CN Rail (Canadian)
     "CP",     // Canadian Pacific (Canadian)
-    "TIH",    // Toromont (Canadian)
-    "CAT",    // Caterpillar
-    "DE",     // Deere
-    "HON",    // Honeywell
-    "UPS",    // UPS
   ],
 
   // Telecommunications sector
   telecommunications: [
     "BCE",    // Bell Canada (Canadian)
     "T",      // Telus (Canadian) / AT&T
-    "VZ",     // Verizon
-    "TMUS",   // T-Mobile
   ],
 
   // Utilities sector
   utilities: [
     "FTS",    // Fortis (Canadian)
     "H",      // Hydro One (Canadian)
-    "AQN",    // Algonquin Power (Canadian)
-    "NEE",    // NextEra Energy
-    "DUK",    // Duke Energy
-    "SO",     // Southern Company
   ],
 
   // Real Estate sector
   "real-estate": [
     "BAM",    // Brookfield Asset Management (Canadian)
-    "BN",     // Brookfield Corp (Canadian)
-    "FSV",    // FirstService (Canadian)
-    "PLD",    // Prologis
-    "AMT",    // American Tower
-    "EQIX",   // Equinix
   ],
 
   // Materials sector
   materials: [
     "NTR",    // Nutrien (Canadian)
-    "CCL",    // CCL Industries (Canadian)
-    "LIN",    // Linde
-    "NEM",    // Newmont
-    "FCX",    // Freeport-McMoRan
   ],
 };
 
