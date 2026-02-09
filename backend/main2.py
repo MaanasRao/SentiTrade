@@ -3,6 +3,7 @@ from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 import importlib.util
 from fetch_history.history_pipeline import predict_today  # ML model
+import uvicorn
 
 # Initialize FastAPI app and middleware at the top
 app = FastAPI()
@@ -66,3 +67,7 @@ def get_recommendation(symbol: str = Query(..., description="Stock symbol to pre
 
     except Exception as e:
         return {"error": str(e)}
+
+
+if __name__ == "__main__":
+    uvicorn.run("main2:app", host="0.0.0.0", port=8000, reload=True)
